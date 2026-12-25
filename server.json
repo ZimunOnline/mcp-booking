@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "online.zimun/booking",
+  "description": "Check availability and book appointments or resources at businesses that use Zimun.online.",
+  "title": "Zimun.online",
+  "version": "1.0.1",
+  "websiteUrl": "https://zimun.online",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zimun.online/o/{org_id}/mcp",
+      "variables": {
+        "org_id": {
+          "description": "Organization ID of the business, including the o_ prefix (e.g. o_demo)",
+          "isRequired": true
+        }
+      }
+    }
+  ]
+}

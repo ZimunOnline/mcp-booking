@@ -1,0 +1,10 @@
+# Zimun booking MCP
+> Customer booking for one business on Zimun (zimun.online): services, availability, holds, bookings, reschedule, cancel.
+
+- Endpoint: https://zimun.online/o/{org_id}/mcp (JSON-RPC over HTTPS). The business owner must switch it on first (Settings -> MCP); on every plan.
+- Status: https://zimun.online/o/{org_id}/.well-known/mcp.json
+- [Tools](docs/tools.md)
+- [Access](docs/access.md)
+- [Prices and reservations: what to show the customer](docs/reservations.md)
+- [Recipes](docs/recipes.md)
+- [Errors and limits](docs/errors-and-limits.md)
